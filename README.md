@@ -13,7 +13,7 @@
 - 📄 Know about my experiences [mohamedeaswy.com/cv](https://mohamedeaswy.com/media/files/fc284a2e78df49a3ec0dfc8fe2c164780393978d/5c)
 ## About Me
 
-Hello! I'm Mohamad ElEaswy, a Mobile Application Developer specializing in Flutter. With over 2 years of professional experience, I have a strong passion for building robust, user-friendly, and high-performance mobile applications for both Android and iOS platforms.
+Hello! I'm Mohamad ElEaswy, a Mobile Application Developer specializing in Flutter. With over 4 years of professional experience, I have a strong passion for building robust, user-friendly, and high-performance mobile applications for both Android and iOS platforms.
 
 ### My Expertise
 
