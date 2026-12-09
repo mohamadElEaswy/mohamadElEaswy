@@ -17,12 +17,12 @@ Hello! I'm Mohamad ElEaswy, a Mobile Application Developer specializing in Flutt
 
 ### My Expertise
 
-- **Languages & Frameworks:** Dart, Flutter, OOP
+- **Languages & Frameworks:** Dart, Flutter, Kotlin, Compose, Python, KMP, Fast API
 - **State Management:** Riverpod, Provider, BLoC
 - **Backend & APIs:** Firebase (Crashlytics, Analytics, Push Notifications, Authentication), Supabase, RESTful APIs
 - **Tools:** Android Studio, Xcode, Figma, Postman, Git
 - **Features:** Push notifications, Apple Pay, Payment integrations, Google Maps, Local Storage (sqflite, get_storage)
-- **Practices:** Clean Code, CI/CD, App Store Deployment
+- **Practices:** Clean Code, CI/CD, App Store Deployment, OOP
 
 ### Achievements
 
