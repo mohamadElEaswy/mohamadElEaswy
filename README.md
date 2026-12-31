@@ -1,63 +1,52 @@
-<h1 align="center">Hi 👋, I'm Mohamed Easwy</h1>
-<h3 align="center">Mobile Application Engineer from Egypt: Flutter, Kotlin and system design</h3>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-light.svg" alt="Mohamed Easwy, mobile application engineer. A skyline of my GitHub contributions over the last year, one tower per day." width="100%">
+</picture>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" title="Jetpack Compose" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" title="Android" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg" alt="Godot" title="Godot" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sentry/sentry-original.svg" alt="Sentry" title="Sentry" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="40" height="40"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="40" height="40"/>
-</p>
-
-I build mobile apps end to end, from system design to store release. I have 5+ years of experience and 10+ apps published on Google Play and the App Store, including Saudi FinTech, booking and tourism products.
+I design, build and ship mobile apps with **Flutter** and **Kotlin**, from system design to store release. In 5+ years I have published 10+ apps on Google Play and the App Store, including Saudi FinTech, booking and tourism products.
 
 - 👨‍💻 All of my projects are available at [mohamedeaswy.com](https://mohamedeaswy.com/)
 - 💬 Ask me about **Flutter, Kotlin, Android internals and mobile system design**
 - 📫 How to reach me **muhamadeleaswy535@gmail.com**
 
-## GitHub activity
+## Selected apps
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-light.svg" alt="My GitHub contributions over the last year" width="100%">
-</picture>
+<p align="center">
+<a href="https://github.com/mohamadElEaswy/telephony_kit"><img src="assets/telephony-kit.svg" alt="telephony_kit: full Android dialer for Flutter, open source" width="49%"></a> <a href="https://mohamedeaswy.com/projects/private-mind"><img src="assets/private-mind.svg" alt="Private Mind: encrypted notes with on-device AI, Kotlin Multiplatform" width="49%"></a>
+<a href="https://mohamedeaswy.com/projects/rannan"><img src="assets/rannan.svg" alt="Rannan: Arabic caller ID, on both stores" width="49%"></a> <a href="https://mohamedeaswy.com/projects/almaarad"><img src="assets/al-maarad.svg" alt="Al-Maarad: Cairo book fair guide that works offline" width="49%"></a>
+<a href="https://mohamedeaswy.com/projects/bosalty"><img src="assets/bosalty.svg" alt="Bosalty: Saudi Arabia trip planner" width="49%"></a> <a href="https://mohamedeaswy.com/projects/cargo-truck-3d"><img src="assets/cargo-truck.svg" alt="Cargo Truck 3D: off-road cargo game" width="49%"></a>
+</p>
 
 ## Application engineering and system design
 
-- **Offline-first apps:** local storage and data sync that keep working in low-signal places, as in [Al-Maarad](https://mohamedeaswy.com/projects/almaarad), the Cairo International Book Fair app.
-- **Local-first and private by design:** encrypted on-device storage and on-device AI in [Private Mind](https://mohamedeaswy.com/projects/private-mind).
-- **Native integration:** Dart connected to Android through JNI, without method channels, in [telephony_kit](https://github.com/mohamadElEaswy/telephony_kit).
-- **Multi-app products:** separate client and provider apps for one booking marketplace, [Taifk](https://mohamedeaswy.com/projects/taifk).
-- **Payments:** Apple Pay, STC Pay, HyperPay, PayTabs and Moyasar integrations.
-- **Maintainable code:** Clean Architecture, SOLID, OOP, reusable packages, code review and CI/CD.
+<a href="https://mohamedeaswy.com/blog/offline-first-book-fair"><img src="assets/offline-first.svg" alt="Offline-first design of Al-Maarad: screens read from a local database, changes wait in a sync queue, and the server fills the database in the background" width="100%"></a>
+
+| App | Problem | What I chose |
+| --- | --- | --- |
+| [Al-Maarad](https://mohamedeaswy.com/projects/almaarad) | Crowded halls with weak signal | Local database first, then a sync queue ([write-up](https://mohamedeaswy.com/blog/offline-first-book-fair)) |
+| [Private Mind](https://mohamedeaswy.com/projects/private-mind) | Notes must stay private | SQLCipher encryption, and AI that runs on the phone with llama.cpp |
+| [telephony_kit](https://github.com/mohamadElEaswy/telephony_kit) | Full dialer control from Dart | JNI bindings instead of method channels ([write-up](https://mohamedeaswy.com/blog/building-a-dialer-in-flutter-with-jnigen)) |
+| [Taifk](https://mohamedeaswy.com/projects/taifk) | One marketplace, two kinds of users | Separate apps for clients and providers |
 
 ## Technologies
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kotlin/kotlin-original.svg" alt="Kotlin" title="Kotlin" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" title="Jetpack Compose" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original.svg" alt="Android" title="Android" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" title="Firebase" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" title="Supabase" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" title="Python" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" title="FastAPI" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg" alt="Godot" title="Godot" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" title="GitHub Actions" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" title="Git" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/xcode/xcode-original.svg" alt="Xcode" title="Xcode" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="36" height="36"/> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" alt="Postman" title="Postman" width="36" height="36"/>
+</p>
 
 | Area | What I use |
 | --- | --- |
 | **Languages** | Dart, Kotlin, Python, GDScript |
 | **Mobile** | Flutter, Android, iOS, Jetpack Compose, Kotlin Multiplatform, Compose Multiplatform |
-| **Native integration** | Platform channels, JNI, jnigen |
-| **Architecture and state** | Clean Architecture, SOLID, BLoC, Riverpod, Provider, offline-first sync |
-| **Backend and APIs** | Firebase, Supabase, FastAPI, REST APIs |
-| **Local data** | SQLite (sqflite), SQLCipher, get_storage |
-| **On-device AI** | llama.cpp, Google ML Kit |
+| **Architecture** | Clean Architecture, SOLID, BLoC, Riverpod, Provider, offline-first sync |
+| **Native** | Platform channels, JNI, jnigen |
+| **Backend** | Firebase, Supabase, FastAPI, REST APIs |
+| **Data and AI** | SQLite, SQLCipher, llama.cpp, Google ML Kit |
 | **Payments** | Apple Pay, STC Pay, HyperPay, PayTabs, Moyasar |
-| **Maps and notifications** | Google Maps, Firebase Cloud Messaging |
-| **Games and 3D** | Godot, flutter_scene, Flutter GPU, AdMob |
-| **CI/CD and release** | GitHub Actions, Codemagic, Git, Bitbucket, App Store and Google Play publishing |
+| **Release** | GitHub Actions, Codemagic, App Store, Google Play |
 | **Monitoring** | Crashlytics, Sentry, Firebase Analytics, Mixpanel |
-| **Tools** | Android Studio, Xcode, Figma, Photoshop, Postman |
-
-## Recent work
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [telephony_kit](https://pub.dev/packages/telephony_kit) | Open-source package for building a full Android dialer in Flutter | Dart, Android, JNI |
-| [Private Mind](https://mohamedeaswy.com/projects/private-mind) | Encrypted notes app with on-device AI, in development | Kotlin Multiplatform, Compose Multiplatform, SQLCipher, llama.cpp |
-| [Mobile Academy](https://github.com/mohamadElEaswy/mobile-academy) | Learning routes for mobile, Python, AI and IoT, with an online code editor | HTML, CSS, JavaScript |
-| [Rannan](https://mohamedeaswy.com/projects/rannan) | Arabic caller ID app | Flutter, native integration |
-| [Taifk](https://mohamedeaswy.com/projects/taifk) | Beauty booking marketplace for Saudi Arabia | Flutter, Firebase |
-| [Bosalty](https://mohamedeaswy.com/projects/bosalty) | Saudi Arabia trip planner | Flutter, Maps |
-| [File Scanner](https://mohamedeaswy.com/projects/file-scanner) | Document scanner | Flutter, Google ML Kit |
-| [Cargo Truck 3D](https://mohamedeaswy.com/projects/cargo-truck-3d) | Off-road cargo game | Godot, GDScript |
-| [Ashom](https://mohamedeaswy.com/projects/ashom) | Saudi FinTech app | Flutter, Supabase, Apple Pay, STC Pay |
+| **Games and 3D** | Godot, flutter_scene, Flutter GPU, AdMob |
+| **Tools** | Android Studio, Xcode, Figma, Photoshop, Postman, Git, Bitbucket |
 
 ## Connect with me
 
