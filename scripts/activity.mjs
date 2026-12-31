@@ -63,8 +63,8 @@ const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>'
 const num = (n) => n.toLocaleString('en-US')
 
 const themes = {
-  light: { surface: '#ffffff', border: '#d1d9e0', ink: '#191919', muted: '#666666', bar: '#257de0', steps: ['#efefef', '#a5cdfa', '#5fa4f0', '#257de0', '#0f4f9c'] },
-  dark: { surface: '#0d1117', border: '#30363d', ink: '#efefef', muted: '#9c9c9c', bar: '#338ced', steps: ['#21262d', '#123f75', '#1c62b5', '#338ced', '#9cc9fb'] },
+  light: { surface: '#ffffff', border: '#d1d9e0', ink: '#191919', muted: '#666666', bar: '#257de0', steps: ['#efefef', '#9dc8f7', '#519ced', '#2370cd', '#0e3d7e'] },
+  dark: { surface: '#0d1117', border: '#30363d', ink: '#efefef', muted: '#9c9c9c', bar: '#338ced', steps: ['#21262d', '#0e3d7e', '#1b64be', '#519ced', '#b6d5f8'] },
 }
 
 function draw(t) {
