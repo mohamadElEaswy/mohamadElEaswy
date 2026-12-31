@@ -15,7 +15,7 @@ I build mobile apps end to end, from system design to store release. I have 5+ y
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-dark.svg">
-  <img src="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-light.svg" alt="My GitHub contributions over the last year and the languages in my public repositories" width="100%">
+  <img src="https://raw.githubusercontent.com/mohamadElEaswy/mohamadElEaswy/output/activity-light.svg" alt="My GitHub contributions over the last year" width="100%">
 </picture>
 
 ## Application engineering and system design

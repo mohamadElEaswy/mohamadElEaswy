@@ -13,10 +13,6 @@ const query = `query($login: String!) {
         weeks { contributionDays { date weekday contributionCount } }
       }
     }
-    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC,
-                 orderBy: { field: PUSHED_AT, direction: DESC }) {
-      nodes { languages(first: 10, orderBy: { field: SIZE, direction: DESC }) { edges { size node { name } } } }
-    }
   }
 }`
 
@@ -51,20 +47,13 @@ const sorted = days.map((d) => d.contributionCount).filter(Boolean).sort((a, b) 
 const cut = [0.25, 0.5, 0.75].map((q) => sorted[Math.floor(q * (sorted.length - 1))] ?? 0)
 const level = (n) => (n ? 1 + cut.filter((c) => n > c).length : 0)
 
-const sizes = {}
-for (const repo of user.repositories.nodes)
-  for (const { size, node } of repo.languages.edges) sizes[node.name] = (sizes[node.name] ?? 0) + size
-const totalSize = Object.values(sizes).reduce((a, b) => a + b, 0) || 1
-const languages = Object.entries(sizes).sort((a, b) => b[1] - a[1]).slice(0, 6)
-  .map(([name, size]) => ({ name, share: size / totalSize }))
-
 const month = (date, opts) => new Date(`${date}T00:00:00Z`).toLocaleDateString('en-US', { timeZone: 'UTC', ...opts })
 const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c])
 const num = (n) => n.toLocaleString('en-US')
 
 const themes = {
-  light: { surface: '#ffffff', border: '#d1d9e0', ink: '#191919', muted: '#666666', bar: '#257de0', steps: ['#efefef', '#9dc8f7', '#519ced', '#2370cd', '#0e3d7e'] },
-  dark: { surface: '#0d1117', border: '#30363d', ink: '#efefef', muted: '#9c9c9c', bar: '#338ced', steps: ['#21262d', '#0e3d7e', '#1b64be', '#519ced', '#b6d5f8'] },
+  light: { surface: '#ffffff', border: '#d1d9e0', ink: '#191919', muted: '#666666', steps: ['#efefef', '#9dc8f7', '#519ced', '#2370cd', '#0e3d7e'] },
+  dark: { surface: '#0d1117', border: '#30363d', ink: '#efefef', muted: '#9c9c9c', steps: ['#21262d', '#0e3d7e', '#1b64be', '#519ced', '#b6d5f8'] },
 }
 
 function draw(t) {
@@ -106,18 +95,7 @@ function draw(t) {
     + t.steps.map((c, i) => `<rect x="${W - 136 + i * STEP}" y="${legendY}" width="12" height="12" rx="2.5" fill="${c}"/>`).join('')
     + text(W - 60, legendY + 10, 'More', { size: 11 })
 
-  const top = legendY + 54
-  const max = languages[0]?.share ?? 1
-  const bars = languages.map(({ name, share }, i) => {
-    const x = i % 2 ? 440 : 24
-    const y = top + 28 + Math.floor(i / 2) * 26
-    const pct = share < 0.01 ? '<1%' : `${Math.round(share * 100)}%`
-    const w = Math.max(3, (share / max) * 190)
-    return text(x, y + 9, name, { fill: t.ink })
-      + `<rect x="${x + 120}" y="${y}" width="${w.toFixed(1)}" height="10" rx="3" fill="${t.bar}"/>`
-      + text(x + 128 + w, y + 9, pct)
-  })
-  const H = top + 28 + Math.ceil(languages.length / 2) * 26 + 12
+  const H = legendY + 34
   const label = `${num(calendar.totalContributions)} GitHub contributions in the last year, ${activeDays} active days, longest streak ${longest} days`
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${label}" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif">
@@ -126,12 +104,10 @@ ${stats.join('')}
 ${months.join('')}${weekdays.join('')}
 ${cells.join('\n')}
 ${legend}
-${languages.length ? text(24, top, 'Languages in my public repositories', { size: 13, fill: t.ink, bold: true }) : ''}
-${bars.join('')}
 </svg>
 `
 }
 
 await mkdir(out, { recursive: true })
 for (const [name, theme] of Object.entries(themes)) await writeFile(`${out}/activity-${name}.svg`, draw(theme))
-console.log(`${calendar.totalContributions} contributions, ${languages.map((l) => l.name).join(', ')}`)
+console.log(`${calendar.totalContributions} contributions`)
